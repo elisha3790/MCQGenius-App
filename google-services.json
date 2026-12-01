@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "641543861249",
+    "project_id": "mcqgenius-94768",
+    "storage_bucket": "mcqgenius-94768.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641543861249:android:b77be370bbbab5ed023c00",
+        "android_client_info": {
+          "package_name": "com.MCQGenius1122"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkli0e-oEBwuNfSHhLdwPy-gOlw57PWvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
